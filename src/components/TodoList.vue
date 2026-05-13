@@ -1,11 +1,11 @@
 <template>
   <div>
     <TransitionGroup name="list" tag="ul">
-      <li v-for="(todo, index) in props.todoList" v-bind:key="index">
+      <li v-for="(todo, index) in store.todoItems" v-bind:key="index">
         <i class="fas fa-check checkBtn" :class="{ checkBtnCompleted: todo.completed }"
-          @click="toggleComplete(todo, index)"></i>
-        <span class="textCompleted: todo.completed">{{ todo.item }}</span>
-        <span class="removeBtn" @click="removeTodo(todo.item, index)">
+          @click="store.toggleComplete(todo, index)"></i>
+        <span :class="{ textCompleted: todo.completed }">{{ todo.item }}</span>
+        <span class="removeBtn" @click="store.removeTodo(todo.item, index)">
           <i class="fas fa-trash-alt"></i>
         </span>
       </li>
@@ -14,18 +14,9 @@
 </template>
 
 <script setup>
+import { useTodoStore } from '@/stores/todo'
 
-const props = defineProps(['todoList'])
-const emit = defineEmits(["remove:todo", "toggle:todo"])
-
-const removeTodo = (todoItem, index) => {
-  emit("remove:todo", todoItem, index);
-};
-
-const toggleComplete = (todoItem, index) => {
-  emit("toggle:todo", todoItem, index);
-}
-
+const store = useTodoStore()
 </script>
 
 <style scoped>

@@ -5,15 +5,13 @@
 
 </template>
 
-<script>
-export default {
-    emits: ['clear:todo'],
-    setup (props, { emit }) {
-        const clearTodo = () => {
-            emit('clear:todo')
-        }        
-        return {clearTodo}
-    }
+<script setup>
+import { useTodoStore } from '@/stores/todo'
+
+const store = useTodoStore()
+
+const clearTodo = () => {
+  store.clearTodo()
 }
 </script>
 

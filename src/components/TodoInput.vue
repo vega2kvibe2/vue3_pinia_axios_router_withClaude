@@ -22,23 +22,21 @@
 <script setup>
 import { ref } from 'vue'
 import MyModal from './common/MyModal.vue'
+import { useTodoStore } from '@/stores/todo'
 
+const store = useTodoStore()
 const showModal = ref(false)
 const newTodoItem = ref("")
-
-const emit = defineEmits(["input:todo", "add:todo"])
 
 const handleInput = (event) => {
   const todoText = event.target.value
   if (!todoText) return
-  emit("input:todo", todoText)
   newTodoItem.value = todoText
 }
 
 const addTodo = () => {
   if (newTodoItem.value !== "") {
-    const todoItemStr = newTodoItem.value
-    emit("add:todo", todoItemStr)
+    store.addTodo(newTodoItem.value)
     clearInput()
   } else {
     showModal.value = !showModal.value
