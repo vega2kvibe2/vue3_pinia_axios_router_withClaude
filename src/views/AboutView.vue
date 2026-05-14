@@ -1,6 +1,28 @@
+<script setup>
+const mode = import.meta.env.VITE_MODE
+const apiUrl = import.meta.env.VITE_API_BASE_URL
+</script>
+
 <template>
   <div class="about">
     <h1>About</h1>
+
+    <div class="card">
+      <div class="card-header">
+        <i class="fas fa-server"></i>
+        <span>환경 정보</span>
+      </div>
+      <ul>
+        <li>
+          <i class="fas fa-circle-dot checkIcon"></i>
+          실행 모드 : <strong class="mode-badge">{{ mode }}</strong>
+        </li>
+        <li>
+          <i class="fas fa-link checkIcon"></i>
+          API URL : <code class="api-url">{{ apiUrl }}</code>
+        </li>
+      </ul>
+    </div>
 
     <div class="card">
       <div class="card-header">
@@ -84,5 +106,21 @@ h1 {
 .checkIcon {
   color: #6478FB;
   font-size: 0.85rem;
+}
+
+.mode-badge {
+  background: linear-gradient(to right, #6478FB, #8763FB);
+  color: white;
+  border-radius: 4px;
+  padding: 0.1rem 0.6rem;
+  font-size: 0.85rem;
+  margin-left: 0.3rem;
+}
+
+.api-url {
+  color: #62acde;
+  font-size: 0.85rem;
+  margin-left: 0.3rem;
+  word-break: break-all;
 }
 </style>
