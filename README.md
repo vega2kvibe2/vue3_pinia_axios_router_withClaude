@@ -6,11 +6,11 @@
 
 `main.js`가 앱 진입점으로, 세 가지 핵심 요소를 초기화합니다.
 
-| 요소 | 파일 | 역할 |
-|------|------|------|
-| Pinia Store | `stores/todo.js` | 전역 상태 관리. `todoItems` 배열을 보유하고 `addTodo`, `removeTodo`, `toggleComplete`, `clearTodo` 액션을 제공합니다. |
-| 루트 컴포넌트 | `App.vue` | 상단 네비게이션(`RouterLink`)과 `RouterView`를 렌더링합니다. |
-| Vue Router | `router/index.js` | `/` → `HomeView`, `/about` → `AboutView`(lazy-load)로 라우팅합니다. |
+| 요소          | 파일              | 역할                                                                                                                  |
+| ------------- | ----------------- | --------------------------------------------------------------------------------------------------------------------- |
+| Pinia Store   | `stores/todo.js`  | 전역 상태 관리. `todoItems` 배열을 보유하고 `addTodo`, `removeTodo`, `toggleComplete`, `clearTodo` 액션을 제공합니다. |
+| 루트 컴포넌트 | `App.vue`         | 상단 네비게이션(`RouterLink`)과 `RouterView`를 렌더링합니다.                                                          |
+| Vue Router    | `router/index.js` | `/` → `HomeView`, `/about` → `AboutView`(lazy-load)로 라우팅합니다.                                                   |
 
 ---
 
@@ -46,46 +46,3 @@ api/todo.js
 store는 `api/todo.js`(axios)를 통해 `localhost:4500/api/todos` 백엔드와 통신합니다.
 
 ---
-
-This template should help get you started developing with Vue 3 in Vite.
-
-## Recommended IDE Setup
-
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
-
-## Recommended Browser Setup
-
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
-
-## Customize configuration
-
-See [Vite Configuration Reference](https://vite.dev/config/).
-
-## Project Setup
-
-```sh
-npm install
-```
-
-### Compile and Hot-Reload for Development
-
-```sh
-npm run dev
-```
-
-### Compile and Minify for Production
-
-```sh
-npm run build
-```
-
-### Lint with [ESLint](https://eslint.org/)
-
-```sh
-npm run lint
-```
