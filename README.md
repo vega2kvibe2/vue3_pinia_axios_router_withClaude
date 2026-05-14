@@ -1,23 +1,57 @@
-# vue3-todo-pinia
+# Vue 3 Todo App with Pinia
 
-This template should help get you started developing with Vue 3 in Vite.
+## 프로젝트 생성 과정 (create-vue)
 
-## Recommended IDE Setup
+```sh
+npm create vue@latest
+```
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+```
+Need to install the following packages:
+create-vue@3.22.3
+Ok to proceed? (y) y
 
-## Recommended Browser Setup
+> npx
+> create-vue
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
+┌  Vue.js - The Progressive JavaScript Framework
+│
+◆  Project name (target directory):
+│  vue3-todo-pinia
+◇  Use TypeScript?
+│  No
+│
+◆  Select features to include in your project:
+│  ◻ JSX Support
+│  ◼ Router (SPA development)
+│  ◼ Pinia (state management)
+│  ◻ Vitest (unit testing)
+│  ◻ End-to-End Testing
+│  ◼ Linter (error prevention)
+│  ◼ Prettier (code formatting)
+└
+◆  Select experimental features to include in your project:
+│  ◻ Replace Prettier with Oxfmt
+│  ◻ Vue 3.6 (beta)
+└
+◆  Skip all example code and start with a blank Vue project?
+│  ● Yes / ○ No
+└
+Scaffolding project in C:\vue3-todo-pinia...
+│
+└  Done. Now run:
 
-## Customize configuration
+   cd vue3-todo-pinia
+   npm install
+   npm run format
+   npm run dev
 
-See [Vite Configuration Reference](https://vite.dev/config/).
+| Optional: Initialize Git in your project directory with:
+
+   git init && git add -A && git commit -m "initial commit"
+```
+
+---
 
 ## Project Setup
 
