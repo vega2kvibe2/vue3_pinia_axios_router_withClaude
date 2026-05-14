@@ -1,11 +1,11 @@
 <template>
   <div>
     <TransitionGroup name="list" tag="ul">
-      <li v-for="(todo, index) in store.todoItems" v-bind:key="index">
+      <li v-for="todo in store.todoItems" v-bind:key="todo.id">
         <i class="fas fa-check checkBtn" :class="{ checkBtnCompleted: todo.completed }"
-          @click="store.toggleComplete(todo, index)"></i>
+          @click="store.toggleComplete(todo)"></i>
         <span :class="{ textCompleted: todo.completed }">{{ todo.item }}</span>
-        <span class="removeBtn" @click="store.removeTodo(todo.item, index)">
+        <span class="removeBtn" @click="store.removeTodo(todo.id)">
           <i class="fas fa-trash-alt"></i>
         </span>
       </li>
