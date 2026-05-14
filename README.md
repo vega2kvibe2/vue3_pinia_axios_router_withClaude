@@ -1,5 +1,10 @@
 # Vue 3 Todo App with Pinia
 
+## 전체 구조
+
+![전체 구조](./archi_image/전체구조.png)
+`src\stores\todo.js 로 todo Store를 생성함`
+
 ## 전체 흐름 요약
 
 ![전체 흐름 요약](./archi_image/1전체흐름요약.png)
@@ -12,7 +17,7 @@
 
 ![컴포넌트 계층](./archi_image/2컴포넌트계층.png)
 
-주목할 점은 API 스타일이 혼재한다는 것입니다. `HomeView`와 `HelloWorld`는 Options API(`components: {}` 등록 방식), 나머지 `TodoInput` / `TodoList` / `TodoFooter`는 `<script setup>`(Composition API)으로 작성되어 있습니다. `MyModal`은 `TodoInput` 안에서 `v-if`로 조건부 렌더링되며 `header` / `body` / `footer` 세 개의 named slot을 가집니다.
+`HomeView`와 `HelloWorld`는 Options API(`components: {}` 등록 방식), 나머지 `TodoInput` / `TodoList` / `TodoFooter`는 `<script setup>`(Composition API)으로 작성되어 있습니다. `MyModal`은 `TodoInput` 안에서 `v-if`로 조건부 렌더링되며 `header` / `body` / `footer` 세 개의 named slot을 가집니다.
 
 ---
 
