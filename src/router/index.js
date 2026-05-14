@@ -13,6 +13,11 @@ const routes = [
     component: () => import('../views/AboutView.vue')
   },
   {
+    path: '/posts/new',
+    name: 'post-new',
+    component: () => import('../views/PostNew.vue')
+  },
+  {
     path: '/posts',
     name: 'posts',
     component: () => import('../views/PostList.vue'),
